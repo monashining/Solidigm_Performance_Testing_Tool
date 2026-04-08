@@ -1,0 +1,30 @@
+{
+    "_comments": [
+        "Both the test cases and preconditioning parameters are based on the Solidigm D5-P5336 Product Specification, February 2025, Revision 007.",
+        "I need to take some time to go through and verify all the SPEC values below.",
+        "MB/s"
+    ],
+    "S4520-2.5": {
+        "Capacity": ["240GB", "480GB", "960GB", "1.92TB", "3.84TB"],
+        "128KB Seq Read (MB/s)": [470, 550, 550, 550, 550],
+        "128KB Seq Write (MB/s)": [233, 460, 510, 510, 510],
+        "8KB Random Read (IOPS)": [22000, 40000, 56000, 56000, 56000],
+        "8KB Random Mixed 70/30 RR/RW (IOPS)": [13500, 23000, 31000, 33000, 32000],
+        "8KB Random Write (IOPS)": [8000, 15000, 22000, 22000, 22000],
+        "4KB Random Read (IOPS)": [44000, 79000, 90000, 91000, 92000],
+        "4KB Random Mixed 70/30 RR/RW (IOPS)": [27000, 43000, 56000, 57000, 56000],
+        "4KB Random Write (IOPS)": [15500, 30000, 43000, 38000, 31000]
+    },
+    
+    "S4520-M2": {
+        "Capacity": ["240GB", "480GB"],
+        "128KB Seq Read (MB/s)": [400, 550],
+        "128KB Seq Write (MB/s)": [233, 500],
+        "8KB Random Read (IOPS)": [20000, 45000],
+        "8KB Random Mixed 70/30 RR/RW (IOPS)": [12500, 29500],
+        "8KB Random Write (IOPS)": [7000, 24000],
+        "4KB Random Read (IOPS)": [42000, 85000],
+        "4KB Random Mixed 70/30 RR/RW (IOPS)": [25000, 56000],
+        "4KB Random Write (IOPS)": [14500, 48000]
+    }
+} 

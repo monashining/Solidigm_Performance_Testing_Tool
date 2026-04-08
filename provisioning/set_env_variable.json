@@ -1,0 +1,27 @@
+{
+    "ubuntu": {
+      "env_file": "~/.bashrc",
+      "export_cmd": "export PYTHONPATH={path}"
+    },
+    "centos": {
+      "env_file": "~/.bash_profile",
+      "export_cmd": "export PYTHONPATH={path}"
+    },
+    "rhel": {
+      "env_file": "~/.bash_profile",
+      "export_cmd": "export PYTHONPATH={path}"
+    },
+    "rocky": {
+      "env_file": "~/.bash_profile",
+      "export_cmd": "export PYTHONPATH={path}"
+    },
+    "almalinux": {
+      "env_file": "~/.bash_profile",
+      "export_cmd": "export PYTHONPATH={path}"
+    },
+    "alpine": {
+      "env_file": "~/.profile",
+      "export_cmd": "export PYTHONPATH={path}"
+    }
+  }
+  

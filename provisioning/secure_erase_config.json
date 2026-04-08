@@ -1,0 +1,15 @@
+{
+    "ubuntu": {
+      "nvme": ["nvme format /dev/{device} -s 1 -n 1", "blkdiscard /dev/{device}"],
+      "sata": ["hdparm --user-master u --security-set-pass NULL /dev/{device}", "hdparm --user-master u --security-erase NULL /dev/{device}"]
+    },
+    "rhel": {
+      "nvme": ["nvme format /dev/{device} -s 1 -n 1", "blkdiscard /dev/{device}"],
+      "sata": ["hdparm --user-master u --security-erase NULL /dev/{device}"]
+    },
+    "default": {
+      "nvme": ["nvme format /dev/{device} -s 1 -n 1", "blkdiscard /dev/{device}"],
+      "sata": ["echo '🪓 Please install hdparm and try again.'"]
+    }
+  }
+  

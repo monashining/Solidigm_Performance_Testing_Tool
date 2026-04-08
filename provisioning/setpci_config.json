@@ -1,0 +1,22 @@
+{
+  "ubuntu": {
+    "power_limit_cmd": "setpci -s {bdf} CAP_PM+10.b=00",
+    "aspm_cmd": "setpci -s {bdf} CAP_PM+F.b=02"
+  },
+  "rhel": {
+    "power_limit_cmd": "setpci -s {bdf} CAP_PM+10.b=01",
+    "aspm_cmd": "setpci -s {bdf} CAP_PM+F.b=01"
+  },
+  "rocky": {
+    "power_limit_cmd": "setpci -s {bdf} CAP_PM+10.b=01",
+    "aspm_cmd": "setpci -s {bdf} CAP_PM+F.b=01"
+  },
+  "centos": {
+    "power_limit_cmd": "setpci -s {bdf} CAP_PM+10.b=01",
+    "aspm_cmd": "setpci -s {bdf} CAP_PM+F.b=01"
+  },
+  "default": {
+    "power_limit_cmd": "setpci -s {bdf} CAP_PM+10.b=00",
+    "aspm_cmd": "setpci -s {bdf} CAP_PM+F.b=02"
+  }
+}

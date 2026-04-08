@@ -1,0 +1,65 @@
+{
+  "D5-P5336-U2-61.44TB-Veriy SPPT": {
+    "test_cases": [
+      {"name": "4KB Read QD1", "rw": "read", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "4KB Write QD1", "rw": "write", "bs": "4k", "iodepth": 1, "numjobs": 1},
+      {"name": "4KB Random Read QD1", "rw": "randread", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "4KB Random Write QD1", "rw": "randwrite", "bs": "4k", "iodepth": 1, "numjobs": 1},
+      {"name": "16KB Read QD1", "rw": "read", "bs": "16k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "16KB Write QD1", "rw": "write", "bs": "16k", "iodepth": 1, "numjobs": 1},
+      {"name": "16KB Random Read QD1", "rw": "randread", "bs": "16k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "16KB Random Write QD1", "rw": "randwrite", "bs": "16k", "iodepth": 1, "numjobs": 1, "precondition": true}
+    ],
+    "precondition": {
+      "4k_read": {"bs": "4k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 30,"size": "100%","cpus_allowed": "0-3","fill_device": 1},
+      "4k_randread": {"bs": "4k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 30,"size": "100%","cpus_allowed": "0-3","fill_device": 1},
+      "16k_read": {"bs": "16k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 30,"size": "100%","cpus_allowed": "0-3","fill_device": 1},
+      "16k_randread": {"bs": "16k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 30,"size": "100%","cpus_allowed": "0-3","fill_device": 1}
+    }
+  },
+  
+  "D5-P5336-U2-61.44TB": {
+    "test_cases": [
+      {"name": "4KB Read QD1", "rw": "read", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "4KB Write QD1", "rw": "write", "bs": "4k", "iodepth": 1, "numjobs": 1},
+      {"name": "4KB Random Read QD1", "rw": "randread", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "4KB Random Write QD1", "rw": "randwrite", "bs": "4k", "iodepth": 1, "numjobs": 1},
+      {"name": "16KB Read QD1", "rw": "read", "bs": "16k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "16KB Write QD1", "rw": "write", "bs": "16k", "iodepth": 1, "numjobs": 1},
+      {"name": "16KB Random Read QD1", "rw": "randread", "bs": "16k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "16KB Random Write QD1", "rw": "randwrite", "bs": "16k", "iodepth": 1, "numjobs": 1, "precondition": true}
+    ],
+    "precondition": {
+      "4k_read": {"bs": "4k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 7200,"size": "100%","cpus_allowed": "0-3","fill_device": 1},
+      "4k_randread": {"bs": "4k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 7200,"size": "100%","cpus_allowed": "0-3","fill_device": 1},
+      "16k_read": {"bs": "16k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 7200,"size": "100%","cpus_allowed": "0-3","fill_device": 1},
+      "16k_randread": {"bs": "16k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 7200,"size": "100%","cpus_allowed": "0-3","fill_device": 1}
+    }
+  },
+
+
+  "D5-P5336-U2-122.88TB": {
+    "test_cases": [
+      {"name": "4KB Read QD1", "rw": "read", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "4KB Write QD1", "rw": "write", "bs": "4k", "iodepth": 1, "numjobs": 1},
+      {"name": "4KB Random Read QD1", "rw": "randread", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "4KB Random Write QD1", "rw": "randwrite", "bs": "4k", "iodepth": 1, "numjobs": 1},
+      {"name": "16KB Read QD1", "rw": "read", "bs": "16k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "16KB Write QD1", "rw": "write", "bs": "16k", "iodepth": 1, "numjobs": 1},
+      {"name": "16KB Random Read QD1", "rw": "randread", "bs": "16k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "16KB Random Write QD1", "rw": "randwrite", "bs": "16k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "32KB Read QD1", "rw": "read", "bs": "32k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "32KB Write QD1", "rw": "write", "bs": "32k", "iodepth": 1, "numjobs": 1},
+      {"name": "32KB Random Read QD1", "rw": "randread", "bs": "32k", "iodepth": 1, "numjobs": 1, "precondition": true},
+      {"name": "32KB Random Write QD1", "rw": "randwrite", "bs": "32k", "iodepth": 1, "numjobs": 1, "precondition": true}
+    ],
+    "precondition": {
+      "4k_read": {"bs": "4k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 7200,"size": "100%","cpus_allowed": "0-3","fill_device": 1},
+      "4k_randread": {"bs": "4k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 7200,"size": "100%","cpus_allowed": "0-3","fill_device": 1},
+      "16k_read": {"bs": "16k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 7200,"size": "100%","cpus_allowed": "0-3","fill_device": 1},
+      "16k_randread": {"bs": "16k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 7200,"size": "100%","cpus_allowed": "0-3","fill_device": 1},
+      "32k_read": {"bs": "32k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 7200,"size": "100%","cpus_allowed": "0-3","fill_device": 1},
+      "32k_randread": {"bs": "32k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 7200,"size": "100%","cpus_allowed": "0-3","fill_device": 1}
+    }
+  }
+}

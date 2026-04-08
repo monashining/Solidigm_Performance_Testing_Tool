@@ -1,0 +1,25 @@
+{
+    "PS1010-E3S-PCIE5-SE-7.68TB": {
+      "test_cases": [
+        {"name": "4KB Read QD1", "rw": "read", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true},
+        {"name": "4KB Read QD32", "rw": "read", "bs": "4k", "iodepth": 32, "numjobs": 1, "precondition": true},
+        {"name": "4KB Write QD1", "rw": "write", "bs": "4k", "iodepth": 1, "numjobs": 1},
+        {"name": "4KB Write QD32", "rw": "write", "bs": "4k", "iodepth": 32, "numjobs": 1},
+        {"name": "4KB Random Read QD1", "rw": "randread", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true},
+        {"name": "4KB Random Read QD32", "rw": "randread", "bs": "4k", "iodepth": 32, "numjobs": 1, "precondition": true},
+        {"name": "4KB Random Write QD1", "rw": "randwrite", "bs": "4k", "iodepth": 1, "numjobs": 1},
+        {"name": "4KB Random Write QD32", "rw": "randwrite", "bs": "4k", "iodepth": 32, "numjobs": 1},
+        {"name": "8KB Random Read QD1", "rw": "randread", "bs": "8k", "iodepth": 1, "numjobs": 1, "precondition": true},
+        {"name": "8KB Random Read QD32", "rw": "randread", "bs": "8k", "iodepth": 32, "numjobs": 1, "precondition": true},
+        {"name": "8KB Random Write QD1", "rw": "randwrite", "bs": "8k", "iodepth": 1, "numjobs": 1, "precondition": true},
+        {"name": "8KB Random Write QD32", "rw": "randwrite", "bs": "8k", "iodepth": 32, "numjobs": 1, "precondition": true}
+      ],
+      "precondition": {
+        "4k_read": {"bs": "4k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 7200,"size": "100%","cpus_allowed": "0-3",},
+        "4k_randread": {"bs": "4k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 7200,"size": "100%","cpus_allowed": "0-3",},
+        "8k_read": {"bs": "8k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 7200,"size": "100%","cpus_allowed": "0-3",},
+        "8k_randread": {"bs": "8k","iodepth": 64,"numjobs": 4,"rw": "write","mode": "runtime","value": 7200,"size": "100%","cpus_allowed": "0-3",}
+      }
+    }
+  }
+  

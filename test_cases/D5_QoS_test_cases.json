@@ -1,0 +1,70 @@
+{
+    "_comments": [
+        "QoS (Quality of Service) test cases for Solidigm D7-PS1010/PS1030 Product Specification, August 2024, Revision 004.",
+        "QoS testing focuses on latency consistency and performance under sustained load conditions.",
+        "These tests are designed to measure the SSD's ability to maintain consistent performance over time.",
+        "Runtime settings are optimized for QoS measurement accuracy.",
+        "QoS tests emphasize latency consistency over peak performance metrics."
+    ],
+    "PS5336-U2-PCIE4-61.44TB-Veriy SPPT": {
+        "test_cases": [
+            {"name": "QoS_4KB_Random_Read_QD1_p99", "rw": "randread", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99"},
+            {"name": "QoS_4KB_Random_Read_QD1_p99.99", "rw": "randread", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99.99"},
+            {"name": "QoS_4KB_Random_Write_QD1_p99", "rw": "randwrite", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99"},
+            {"name": "QoS_4KB_Random_Write_QD1_p99.99", "rw": "randwrite", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99.99"},
+            {"name": "QoS_8KB_Random_Read_QD1_p99", "rw": "randread", "bs": "8k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99"},
+            {"name": "QoS_8KB_Random_Read_QD1_p99.99", "rw": "randread", "bs": "8k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99.99"},
+            {"name": "QoS_8KB_Random_Write_QD1_p99", "rw": "randwrite", "bs": "8k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99"},
+            {"name": "QoS_8KB_Random_Write_QD1_p99.99", "rw": "randwrite", "bs": "8k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99.99"}
+        ],
+        "precondition": {
+            "4k_randread": {"bs": "4k", "iodepth": 64, "numjobs": 4, "rw": "write", "mode": "runtime", "value": 30, "size": "100%", "cpus_allowed": "0-3", },
+            "4k_randwrite": {"bs": "4k", "iodepth": 64, "numjobs": 4, "rw": "randwrite", "mode": "runtime", "value": 30, "size": "100%", "cpus_allowed": "0-3", },
+            "8k_randread": {"bs": "8k", "iodepth": 64, "numjobs": 4, "rw": "write", "mode": "runtime", "value": 30, "size": "100%", "cpus_allowed": "0-3", },
+            "8k_randwrite": {"bs": "8k", "iodepth": 64, "numjobs": 4, "rw": "randwrite", "mode": "runtime", "value": 30, "size": "100%", "cpus_allowed": "0-3", }
+        }
+    },
+
+    "PS5336-U2-PCIE4-61.44TB": {
+        "test_cases": [
+            {"name": "QoS_4KB_Random_Read_QD1_p99", "rw": "randread", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99"},
+            {"name": "QoS_4KB_Random_Read_QD1_p99.99", "rw": "randread", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99.99"},
+            {"name": "QoS_4KB_Random_Write_QD1_p99", "rw": "randwrite", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99"},
+            {"name": "QoS_4KB_Random_Write_QD1_p99.99", "rw": "randwrite", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99.99"},
+            {"name": "QoS_8KB_Random_Read_QD1_p99", "rw": "randread", "bs": "8k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99"},
+            {"name": "QoS_8KB_Random_Read_QD1_p99.99", "rw": "randread", "bs": "8k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99.99"},
+            {"name": "QoS_8KB_Random_Write_QD1_p99", "rw": "randwrite", "bs": "8k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99"},
+            {"name": "QoS_8KB_Random_Write_QD1_p99.99", "rw": "randwrite", "bs": "8k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99.99"}
+        ],
+        "precondition": {
+            "4k_randread": {"bs": "4k", "iodepth": 64, "numjobs": 4, "rw": "write", "mode": "runtime", "value": 7200, "size": "100%", "cpus_allowed": "0-3", },
+            "4k_randwrite": {"bs": "4k", "iodepth": 64, "numjobs": 4, "rw": "randwrite", "mode": "runtime", "value": 7200, "size": "100%", "cpus_allowed": "0-3", },
+            "8k_randread": {"bs": "8k", "iodepth": 64, "numjobs": 4, "rw": "write", "mode": "runtime", "value": 7200, "size": "100%", "cpus_allowed": "0-3", },
+            "8k_randwrite": {"bs": "8k", "iodepth": 64, "numjobs": 4, "rw": "randwrite", "mode": "runtime", "value": 7200, "size": "100%", "cpus_allowed": "0-3", }
+        }
+    },
+    "PS5336-U2-PCIE4-122.88TB": {
+        "test_cases": [
+            {"name": "QoS_4KB_Random_Read_QD1_p99", "rw": "randread", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99"},
+            {"name": "QoS_4KB_Random_Read_QD1_p99.99", "rw": "randread", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99.99"},
+            {"name": "QoS_4KB_Random_Write_QD1_p99", "rw": "randwrite", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99"},
+            {"name": "QoS_4KB_Random_Write_QD1_p99.99", "rw": "randwrite", "bs": "4k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99.99"},
+            {"name": "QoS_8KB_Random_Read_QD1_p99", "rw": "randread", "bs": "8k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99"},
+            {"name": "QoS_8KB_Random_Read_QD1_p99.99", "rw": "randread", "bs": "8k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99.99"},
+            {"name": "QoS_8KB_Random_Write_QD1_p99", "rw": "randwrite", "bs": "8k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99"},
+            {"name": "QoS_8KB_Random_Write_QD1_p99.99", "rw": "randwrite", "bs": "8k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99.99"},
+            {"name": "QoS_32KB_Random_Read_QD1_p99", "rw": "randread", "bs": "32k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99"},
+            {"name": "QoS_32KB_Random_Read_QD1_p99.99", "rw": "randread", "bs": "32k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99.99"},
+            {"name": "QoS_32KB_Random_Write_QD1_p99", "rw": "randwrite", "bs": "32k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99"},
+            {"name": "QoS_32KB_Random_Write_QD1_p99.99", "rw": "randwrite", "bs": "32k", "iodepth": 1, "numjobs": 1, "precondition": true, "percentile": "p99.99"}
+        ],
+        "precondition": {
+            "4k_randread": {"bs": "4k", "iodepth": 64, "numjobs": 4, "rw": "write", "mode": "runtime", "value": 7200, "size": "100%", "cpus_allowed": "0-3", },
+            "4k_randwrite": {"bs": "4k", "iodepth": 64, "numjobs": 4, "rw": "randwrite", "mode": "runtime", "value": 7200, "size": "100%", "cpus_allowed": "0-3", },
+            "8k_randread": {"bs": "8k", "iodepth": 64, "numjobs": 4, "rw": "write", "mode": "runtime", "value": 7200, "size": "100%", "cpus_allowed": "0-3", },
+            "8k_randwrite": {"bs": "8k", "iodepth": 64, "numjobs": 4, "rw": "randwrite", "mode": "runtime", "value": 7200, "size": "100%", "cpus_allowed": "0-3", },
+            "32k_randread": {"bs": "32k", "iodepth": 64, "numjobs": 4, "rw": "write", "mode": "runtime", "value": 7200, "size": "100%", "cpus_allowed": "0-3", },
+            "32k_randwrite": {"bs": "32k", "iodepth": 64, "numjobs": 4, "rw": "randwrite", "mode": "runtime", "value": 7200, "size": "100%", "cpus_allowed": "0-3", }
+        }
+    }
+}

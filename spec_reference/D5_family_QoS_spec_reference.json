@@ -1,0 +1,28 @@
+{
+  "D5-P5336-U2": {
+    "61.44TB": {
+        "4KB Random Read QD1 p99": 180,
+        "4KB Random Read QD1 p99.99": 280,
+        "4KB Random Write QD1 p99": 1400,
+        "4KB Random Write QD1 p99.99": 7800,
+        "16KB Random Read QD1 p99": 220,
+        "16KB Random Read QD1 p99.99": 100,
+        "16KB Random Write QD1 p99": 260,
+        "16KB Random Write QD1 p99.99": 4300
+    },
+    "122.88TB": {
+        "4KB Random Read QD1 p99": 180,
+        "4KB Random Read QD1 p99.99": 280,
+        "4KB Random Write QD1 p99": 600,
+        "4KB Random Write QD1 p99.99": 6700,
+        "16KB Random Read QD1 p99": 220,
+        "16KB Random Read QD1 p99.99": 600,
+        "16KB Random Write QD1 p99": 260,
+        "16KB Random Write QD1 p99.99": 5800,
+        "32KB Random Read QD1 p99": 680,
+        "32KB Random Read QD1 p99.99": 500,
+        "32KB Random Write QD1 p99": 680,
+        "32KB Random Write QD1 p99.99": 5800
+    }
+}
+}

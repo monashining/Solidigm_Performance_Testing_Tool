@@ -1,0 +1,41 @@
+{
+    "AMI": {
+        "description": "AMI Redfish Server",
+        "paths": {
+            "storage": "/Systems/Self/Storage/StorageUnit_0",
+            "thermal": "/Chassis/1/Thermal",
+            "systems": "/Systems/Self"
+        },
+        "example": {
+            "server": "server6",
+            "product": "AMI Redfish Server",
+            "storage_path": "/redfish/v1/Systems/Self/Storage/StorageUnit_0"
+        }
+    },
+    "Dell": {
+        "description": "Dell PowerEdge Servers",
+        "paths": {
+            "storage": "/Systems/System.Embedded.1/Storage",
+            "thermal": "/Chassis/System.Embedded.1/Thermal",
+            "systems": "/Systems/System.Embedded.1"
+        },
+        "example": {
+            "server": "PowerEdge R750",
+            "product": "Dell PowerEdge",
+            "storage_path": "/redfish/v1/Systems/System.Embedded.1/Storage"
+        }
+    },
+    "HPE": {
+        "description": "HPE ProLiant Servers",
+        "paths": {
+            "storage": "/Systems/1/Storage",
+            "thermal": "/Chassis/1/Thermal",
+            "systems": "/Systems/1"
+        },
+        "example": {
+            "server": "ProLiant DL380",
+            "product": "HPE ProLiant",
+            "storage_path": "/redfish/v1/Systems/1/Storage"
+        }
+    }
+} 

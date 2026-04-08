@@ -1,0 +1,60 @@
+{
+  "_comments": [
+    "D5 Consistency 測試案例範本，請依實際需求擴充。",
+    "每個容量下可自訂 test_cases 與 precondition。",
+    "且要確保ssd 進入到穩定狀態"
+  ],
+
+  "D5-P5336-U2-61.44TB-Veriy SPPT": {
+    "test_cases": [
+      {"name": "Consistency_4KB_Random_Write","rw": "randwrite","bs": "4k","iodepth": 32,"numjobs": 8,"precondition": true},
+      {"name": "Consistency_4KB_Random_Read","rw": "randread","bs": "4k","iodepth": 32,"numjobs": 8,"precondition": true},
+      {"name": "Consistency_16KB_Random_Write","rw": "randwrite","bs": "16k","iodepth": 32,"numjobs": 8,"precondition": true},
+      {"name": "Consistency_16KB_Random_Read","rw": "randread","bs": "16k","iodepth": 32,"numjobs": 8,"precondition": true}
+
+    ],
+    "precondition": {
+      "4k_randwrite": {"bs": "4k","iodepth": 64,"numjobs": 4,"rw": "randwrite","mode": "runtime", "value": 30,"size": "100%",},
+      "4k_randread": {"bs": "4k","iodepth": 64,"numjobs": 4,"rw": "randread","mode": "runtime","value": 30,"size": "100%",},
+      "16k_randwrite": {"bs": "16k","iodepth": 64,"numjobs": 4,"rw": "randwrite","mode": "runtime","value": 30,"size": "100%",},
+      "16k_randread": {"bs": "16k","iodepth": 64,"numjobs": 4,"rw": "randread","mode": "runtime","value": 30,"size": "100%",}
+    }
+  },
+
+
+  "D5-P5336-U2-61.44TB": {
+    "test_cases": [
+      {"name": "Consistency_4KB_Random_Write","rw": "randwrite","bs": "4k","iodepth": 32,"numjobs": 8,"precondition": true},
+      {"name": "Consistency_4KB_Random_Read","rw": "randread","bs": "4k","iodepth": 32,"numjobs": 8,"precondition": true},
+      {"name": "Consistency_16KB_Random_Write","rw": "randwrite","bs": "16k","iodepth": 32,"numjobs": 8,"precondition": true},
+      {"name": "Consistency_16KB_Random_Read","rw": "randread","bs": "16k","iodepth": 32,"numjobs": 8,"precondition": true}
+
+    ],
+    "precondition": {
+      "4k_randwrite": {"bs": "4k","iodepth": 64,"numjobs": 4,"rw": "randwrite","mode": "runtime", "value": 7200,"size": "100%",},
+      "4k_randread": {"bs": "4k","iodepth": 64,"numjobs": 4,"rw": "randread","mode": "runtime","value": 7200,"size": "100%",},
+      "16k_randwrite": {"bs": "16k","iodepth": 64,"numjobs": 4,"rw": "randwrite","mode": "runtime","value": 7200,"size": "100%",},
+      "16k_randread": {"bs": "16k","iodepth": 64,"numjobs": 4,"rw": "randread","mode": "runtime","value": 7200,"size": "100%",}
+    }
+  },
+
+  "D5-P5336-U2-122.88TB": {
+    "test_cases": [
+      {"name": "Consistency_4KB_Random_Write","rw": "randwrite","bs": "4k","iodepth": 32,"numjobs": 8,"precondition": true},
+      {"name": "Consistency_4KB_Random_Read","rw": "randread","bs": "4k","iodepth": 32,"numjobs": 8,"precondition": true},
+      {"name": "Consistency_16KB_Random_Write","rw": "randwrite","bs": "16k","iodepth": 32,"numjobs": 8,"precondition": true},
+      {"name": "Consistency_16KB_Random_Read","rw": "randread","bs": "16k","iodepth": 32,"numjobs": 8,"precondition": true},
+      {"name": "Consistency_32KB_Random_Write","rw": "randwrite","bs": "32k","iodepth": 32,"numjobs": 8,"precondition": true},
+      {"name": "Consistency_32KB_Random_Read","rw": "randread","bs": "32k","iodepth": 32,"numjobs": 8,"precondition": true}
+
+    ],
+    "precondition": {
+      "4k_randwrite": {"bs": "4k","iodepth": 64,"numjobs": 4,"rw": "randwrite","mode": "runtime", "value": 7200,"size": "100%",},
+      "4k_randread": {"bs": "4k","iodepth": 64,"numjobs": 4,"rw": "randread","mode": "runtime","value": 7200,"size": "100%",},
+      "16k_randwrite": {"bs": "16k","iodepth": 64,"numjobs": 4,"rw": "randwrite","mode": "runtime","value": 7200,"size": "100%",},
+      "16k_randread": {"bs": "16k","iodepth": 64,"numjobs": 4,"rw": "randread","mode": "runtime","value": 7200,"size": "100%",},
+      "32k_randwrite": {"bs": "32k","iodepth": 64,"numjobs": 4,"rw": "randwrite","mode": "runtime","value": 7200,"size": "100%",},
+      "32k_randread": {"bs": "32k","iodepth": 64,"numjobs": 4,"rw": "randread","mode": "runtime","value": 7200,"size": "100%",}
+    }
+  }
+}

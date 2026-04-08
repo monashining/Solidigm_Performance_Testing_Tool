@@ -1,0 +1,25 @@
+{
+    "intel": {
+      "lspci_cmd": "lspci -vvvs {bdf}"
+    },
+    "amd": {
+      "lspci_cmd": "lspci -k -s {bdf}"
+    },
+    "ubuntu": {
+      "lspci_cmd": "lspci -vvvs {bdf}"
+    },
+    "rhel": {
+      "lspci_cmd": "lspci -vvvs {bdf}"
+    },
+    "rocky": {
+      "lspci_cmd": "lspci -k -s {bdf}"
+    },
+    "centos": {
+      "lspci_cmd": "lspci -vvvs {bdf}"
+    },
+    "default": {
+      "lspci_cmd": "lspci -vvvs {bdf}"
+    }
+  }
+  
+  

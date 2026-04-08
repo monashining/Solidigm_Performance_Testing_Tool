@@ -1,0 +1,57 @@
+{
+    "P1010-U2-PCIE5-7.68TB": {
+        "block_sizes": ["4k", "8k"],
+        "configs": {
+            "4k": {
+                "runtime": 288000,
+                "numjobs": 8,
+                "iodepth": 256
+            },
+            "8k": {
+                "runtime": 216000,
+                "numjobs": 8,
+                "iodepth": 256
+            }
+        }
+    },
+    "P1010-U2-PCIE5-15.36TB": {
+        "block_sizes": ["4k", "16k", "32k"],
+        "configs": {
+            "4k": {
+                "runtime": 570000,
+                "numjobs": 8,
+                "iodepth": 256
+            },
+            "16k": {
+                "runtime": 390000,
+                "numjobs": 8,
+                "iodepth": 256
+            },
+            "32k": {
+                "runtime": 216000,
+                "numjobs": 8,
+                "iodepth": 256
+            }
+        }
+    },
+    "P5810-U2-PCIE4-3.2TB": {
+        "block_sizes": ["4k", "8k", "16k"],
+        "configs": {
+            "4k": {
+                "runtime": 144000,
+                "numjobs": 8,
+                "iodepth": 256
+            },
+            "8k": {
+                "runtime": 108000,
+                "numjobs": 8,
+                "iodepth": 256
+            },
+            "16k": {
+                "runtime": 72000,
+                "numjobs": 8,
+                "iodepth": 256
+            }
+        }
+    }
+}

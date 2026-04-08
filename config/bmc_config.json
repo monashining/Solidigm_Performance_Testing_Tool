@@ -1,0 +1,11 @@
+{
+    "bmc_servers": [
+        {
+            "name": "BMC Server 1",
+            "host": "10.244.152.204",
+            "username": "root",
+            "password": "calvin",
+            "verify_ssl": false
+        }
+    ]
+} 

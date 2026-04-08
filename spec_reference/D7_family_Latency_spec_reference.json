@@ -1,0 +1,18 @@
+{
+  "D7-P1010-E3.S": {
+    "7.68TB": {
+      "4KB Sequential Read QD1": 60,
+      "4KB Sequential Read QD32": 150,
+      "4KB Sequential Write QD1": 7,
+      "4KB Sequential Write QD32": 100,
+      "4KB Random Read QD1": 60,
+      "4KB Random Read QD32": 70,
+      "8KB Random Read QD1": 135,
+      "8KB Random Read QD32": 135,
+      "8KB Random Write QD1": 50,
+      "8KB Random Write QD32": 50
+    
+    }
+   
+  }
+}

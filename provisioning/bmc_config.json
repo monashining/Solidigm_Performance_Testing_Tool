@@ -1,0 +1,86 @@
+{
+    "current_server": "",
+    
+    "default_settings": {
+        "timeout": 30,
+        "retry_attempts": 3,
+        "verify_ssl": false,
+        "log_level": "INFO",
+        "retry_delay": 5
+    },
+    
+    "bmc_servers": {
+        "server1": {
+            "hostname": "Server1",
+            "bmc_ip": "192.168.1.100",
+            "username": "admin",
+            "password": "password",
+            "vendor": "Dell",
+            "model": "PowerEdge R750",
+            "location": "Lab A",
+            "notes": "Primary test server",
+            "redfish_version": "1.6.0",
+            "last_updated": "2024-03-20",
+            "metadata": {
+                "location": "Lab A",
+                "rack": "Rack 1",
+                "position": "U10"
+            }
+        },
+        "server2": {
+            "hostname": "Server2",
+            "bmc_ip": "192.168.1.101",
+            "username": "admin",
+            "password": "password",
+            "vendor": "Dell",
+            "model": "PowerEdge R750",
+            "location": "Lab B",
+            "notes": "Secondary test server",
+            "redfish_version": "1.6.0",
+            "last_updated": "2024-03-20",
+            "metadata": {
+                "location": "Lab A",
+                "rack": "Rack 1",
+                "position": "U11"
+            }
+        },
+        "server5": {
+            "hostname": "TPE5",
+            "bmc_ip": "10.244.152.139",
+            "username": "admin",
+            "password": "NI7ND900063",
+            "vendor": "Dell",
+            "model": "R283-S98-AAE1-000",
+            "redfish_version": "1.6.0",
+            "last_updated": "2024-03-20",
+            "metadata": {
+                "location": "Lab A",
+                "rack": "Rack 1",
+                "position": "U12"
+            }
+        },
+        "server6": {
+            "hostname": "TPE6",
+            "bmc_ip": "10.244.152.204",
+            "username": "admin",
+            "password": "NH5PC300105",
+            "vendor": "AMI",
+            "model": "R283-S98-AAE1-000",
+            "redfish_version": "1.6.0",
+            "last_updated": "2024-03-20",
+            "metadata": {
+                "location": "Lab A",
+                "rack": "Rack 1",
+                "position": "U13"
+            },
+            "monitored_ssds": [
+                "NVMeG0_TEMP",
+                "NVMeG1_TEMP",
+                "NVMeG2_TEMP",
+                "NVMeG3_TEMP",
+                "NVMeG4_TEMP",
+                "NVMeG5_TEMP"
+            ]
+        }
+    }
+} 

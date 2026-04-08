@@ -1,0 +1,23 @@
+{
+  "PS1010-E3S-PCIE5-SE-7.68TB": {
+    "test_cases": [
+      {"name": "Consistency_128KB_Seq_Read", "rw": "read", "bs": "128k", "iodepth": 128, "numjobs": 1, "precondition": true},
+      {"name": "Consistency_128KB_Seq_Write", "rw": "write", "bs": "128k", "iodepth": 128, "numjobs": 1, "precondition": true},
+
+      {"name": "Consistency_4KB_Random_Read", "rw": "randread", "bs": "4k", "iodepth": 64, "numjobs": 8, "precondition": true},
+      {"name": "Consistency_4KB_Random_Write", "rw": "randwrite", "bs": "4k", "iodepth": 64, "numjobs": 8, "precondition": true},
+      {"name": "Consistency_4KB_Mixed_RW_70_30", "rw": "randrw", "bs": "4k", "iodepth": 64, "numjobs": 8, "rwmixread": 70, "precondition": true},
+
+      {"name": "Consistency_8KB_Random_Read", "rw": "randread", "bs": "8k", "iodepth": 64, "numjobs": 8, "precondition": true},
+      {"name": "Consistency_8KB_Random_Write", "rw": "randwrite", "bs": "8k", "iodepth": 64, "numjobs": 8, "precondition": true},
+      {"name": "Consistency_8KB_Mixed_RW_70_30", "rw": "randrw", "bs": "8k", "iodepth": 64, "numjobs": 8, "rwmixread": 70, "precondition": true}
+    ],
+    "precondition": {
+      "128k_seqwrite": {"bs": "128k", "iodepth": 64, "numjobs": 4, "rw": "write", "mode": "runtime", "value": 7200, "size": "100%", },
+      "4k_randwrite": {"bs": "4k", "iodepth": 64, "numjobs": 4, "rw": "randwrite", "mode": "runtime", "value": 7200, "size": "100%", },
+      "4k_randread": {"bs": "4k", "iodepth": 64, "numjobs": 4, "rw": "randread", "mode": "runtime", "value": 7200, "size": "100%", },
+      "8k_randwrite": {"bs": "8k", "iodepth": 64, "numjobs": 4, "rw": "randwrite", "mode": "runtime", "value": 7200, "size": "100%", },
+      "8k_randread": {"bs": "8k", "iodepth": 64, "numjobs": 4, "rw": "randread", "mode": "runtime", "value": 7200, "size": "100%", }
+    }
+  }
+}

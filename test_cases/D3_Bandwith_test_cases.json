@@ -1,0 +1,102 @@
+{
+    "_comments": [
+        "Both the test cases and preconditioning parameters are based on the Solidigm D3-S4520 Product Specification, October 2025, Revision 001."
+    ],
+    "S4520-M2-SATA-480GB-QCT-Intel-KVL": {
+        "default_ioengine": "libaio",
+        "test_cases": [
+            {"name": "128KB_Seq_Write", "rw": "write", "bs": "128k", "iodepth": 32, "numjobs": 1, "precondition": true,"skip_seq_two_loop": false,"skip_format": false},
+            {"name": "128KB_Seq_Read", "rw": "read", "bs": "128k", "iodepth": 32, "numjobs": 1},
+            { "name": "Only_8K_Random_Prefill", "rw": "randwrite", "bs": "8k", "iodepth": 32, "numjobs": 1,"precondition": true,
+            "random_prefill_key": "8KB-rnd-write",
+            "skip_format": true,
+            "skip_seq_prefill": true,
+            "skip_seq_two_loop": true,
+            "prefill_only": true
+            },
+            {"name": "8KB_Random_Read", "rw": "randread", "bs": "8k", "iodepth": 32, "numjobs": 1},
+            {"name": "8KB_Random_Write", "rw": "randwrite", "bs": "8k", "iodepth": 32, "numjobs": 1},
+            { "name": "Only_4K_Random_Prefill", "rw": "randwrite", "bs": "4k", "iodepth": 32, "numjobs": 1,"precondition": true,
+            "random_prefill_key": "4KB-rnd-write",
+            "skip_format": true,
+            "skip_seq_prefill": true,
+            "skip_seq_two_loop": true,
+            "prefill_only": true
+            },
+            {"name": "4KB_Random_Read", "rw": "randread", "bs": "4k", "iodepth": 32, "numjobs": 1},
+            {"name": "4KB_Random_Write", "rw": "randwrite", "bs": "4k", "iodepth": 32, "numjobs": 1}
+            
+        ],
+
+        "precondition": {
+            "write": { "bs": "128k", "iodepth": 128, "numjobs": 4, "rw": "write", "mode": "loop", "value": 2, "size": "100%","fill_device": 1 },
+            "8KB-rnd-write": { "bs": "8k", "iodepth": 32, "numjobs": 8, "rw": "randwrite", "runtime": 9600, "size": "100%","fill_device": 1 },
+            "4KB-rnd-write":  { "bs": "4k",  "iodepth": 32, "numjobs": 8, "rw": "randwrite", "runtime": 9600, "size": "100%","fill_device": 1 }
+        }
+    },
+
+    
+    "S4520-2.5-SATA-480GB": {
+        "default_ioengine": "libaio",
+        "test_cases": [
+            {"name": "128KB_Seq_Write", "rw": "write", "bs": "128k", "iodepth": 32, "numjobs": 1, "precondition": true,"skip_seq_two_loop": false,"skip_format": false},
+            {"name": "128KB_Seq_Read", "rw": "read", "bs": "128k", "iodepth": 32, "numjobs": 1},
+            { "name": "Only_8K_Random_Prefill", "rw": "randwrite", "bs": "8k", "iodepth": 8, "numjobs": 4,"precondition": true,
+            "random_prefill_key": "8KB-rnd-write",
+            "skip_format": true,
+            "skip_seq_prefill": true,
+            "skip_seq_two_loop": true,
+            "prefill_only": true
+            },
+            {"name": "8KB_Random_Write", "rw": "randwrite", "bs": "8k", "iodepth": 8, "numjobs": 4},
+            {"name": "8KB_Random_Read", "rw": "randread", "bs": "8k", "iodepth": 8, "numjobs": 4},
+            { "name": "Only_4K_Random_Prefill", "rw": "randwrite", "bs": "4k", "iodepth": 8, "numjobs": 4,"precondition": true,
+            "random_prefill_key": "4KB-rnd-write",
+            "skip_format": true,
+            "skip_seq_prefill": true,
+            "skip_seq_two_loop": true,
+            "prefill_only": true
+            },
+            {"name": "4KB_Random_Write", "rw": "randwrite", "bs": "4k", "iodepth": 8, "numjobs": 4},
+            {"name": "4KB_Random_Read", "rw": "randread", "bs": "4k", "iodepth": 8, "numjobs": 4}
+        ],
+
+        "precondition": {
+            "write": { "bs": "128k", "iodepth": 128, "numjobs": 1, "rw": "write", "mode": "loop", "value": 2, "size": "100%","fill_device": 1 },
+            "8KB-rnd-write": { "bs": "8k", "iodepth": 8, "numjobs": 4, "rw": "randwrite", "runtime": 9600, "size": "100%","fill_device": 1 },
+            "4KB-rnd-write":  { "bs": "4k",  "iodepth": 8, "numjobs": 4, "rw": "randwrite", "runtime": 9600, "size": "100%","fill_device": 1 }
+        }
+    },
+
+    "S4520-M2-SATA-480GB": {
+        "default_ioengine": "libaio",
+        "test_cases": [
+            {"name": "128KB_Seq_Write", "rw": "write", "bs": "128k", "iodepth": 32, "numjobs": 1, "precondition": true,"skip_seq_two_loop": false,"skip_format": false},
+            {"name": "128KB_Seq_Read", "rw": "read", "bs": "128k", "iodepth": 32, "numjobs": 1},
+            { "name": "Only_8K_Random_Prefill", "rw": "randwrite", "bs": "8k", "iodepth": 8, "numjobs": 4,"precondition": true,
+            "random_prefill_key": "8KB-rnd-write",
+            "skip_format": true,
+            "skip_seq_prefill": true,
+            "skip_seq_two_loop": true,
+            "prefill_only": true
+            },
+            {"name": "8KB_Random_Write", "rw": "randwrite", "bs": "8k", "iodepth": 8, "numjobs": 4},
+            {"name": "8KB_Random_Read", "rw": "randread", "bs": "8k", "iodepth": 8, "numjobs": 4},
+            { "name": "Only_4K_Random_Prefill", "rw": "randwrite", "bs": "4k", "iodepth": 8, "numjobs": 4,"precondition": true,
+            "random_prefill_key": "4KB-rnd-write",
+            "skip_format": true,
+            "skip_seq_prefill": true,
+            "skip_seq_two_loop": true,
+            "prefill_only": true
+            },
+            {"name": "4KB_Random_Write", "rw": "randwrite", "bs": "4k", "iodepth": 8, "numjobs": 4},
+            {"name": "4KB_Random_Read", "rw": "randread", "bs": "4k", "iodepth": 8, "numjobs": 4}
+        ],
+
+        "precondition": {
+            "write": { "bs": "128k", "iodepth": 128, "numjobs": 1, "rw": "write", "mode": "loop", "value": 2, "size": "100%","fill_device": 1 },
+            "8KB-rnd-write": { "bs": "8k", "iodepth": 8, "numjobs": 4, "rw": "randwrite", "runtime": 9600, "size": "100%","fill_device": 1 },
+            "4KB-rnd-write":  { "bs": "4k",  "iodepth": 8, "numjobs": 4, "rw": "randwrite", "runtime": 9600, "size": "100%","fill_device": 1 }
+        }
+    }
+}

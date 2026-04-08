@@ -1,0 +1,33 @@
+{
+    "_comments": [
+        "Both the test cases and preconditioning parameters are based on the Solidigm D5-P5336 Product Specification, February 2025, Revision 007.",
+        "I need to take some time to go through and verify all the SPEC values below.",
+        "MB/s"
+    ],
+    
+    "P5336-U2": {
+        "Capacity": ["7.68TB", "15.36TB", "30.72TB", "61.44TB","122.88TB"],
+        "128KB Seq Read (MB/s)": [6800, 7000, 7000, 7000, 7000],
+        "128KB Seq Write (MB/s)": [1800, 3000, 3000, 3000, 3000],
+        "32KB Random Read (IOPS)": [0, 0, 0, 0, 190000],
+        "32KB Random Mixed 70/30 RR/RW (IOPS)": [0, 0, 0, 0, 49000],
+        "32KB Random Write (IOPS)": [0, 0, 0, 0, 19000],
+        "16KB Random Read (IOPS)": [380000, 430000, 430000, 430000, 410000],
+        "16KB Random Mixed 70/30 RR/RW (IOPS)": [49200, 90000, 112000, 116000, 49000],
+        "16KB Random Write (IOPS)": [17900, 29900, 39200, 42600, 18000],
+        "4KB Random Read (IOPS)": [770000, 1005000, 1005000, 1005000, 900000],
+        "4KB Random Mixed 70/30 RR/RW (IOPS)": [41400, 79000, 100300, 98500, 52000],
+        "4KB Random Write (IOPS)": [15000, 24000, 32500, 33500, 18000]
+    },
+    "P5430-U2": {
+        "Capacity": ["3.84TB", "7.68TB", "15.36TB", "30.72TB"],
+        "128KB Seq Read (MB/s)": [5200, 6800, 7000, 7000],
+        "128KB Seq Write (MB/s)": [900, 1730, 3000, 3000],
+        "8KB Random Read (IOPS)": [473000, 651000, 763500, 764000],
+        "8KB Random Mixed 70/30 RR/RW (IOPS)": [575000, 111500, 160500, 232000],
+        "8KB Random Write (IOPS)": [27000, 51000, 63000, 86000],
+        "4KB Random Read (IOPS)": [516000, 717000, 934500, 971000],
+        "4KB Random Mixed 70/30 RR/RW (IOPS)": [96500, 184000, 265000, 220500],
+        "4KB Random Write (IOPS)": [54500, 100000, 120000, 78000]
+    }
+} 

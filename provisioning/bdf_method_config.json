@@ -1,0 +1,44 @@
+{
+    "ubuntu": {
+      "method": "sysfs"
+    },
+    "centos": {
+      "method": "sysfs"
+    },
+    "rhel": {
+      "method": "sysfs"
+    },
+    "rocky": {
+      "method": "sysfs"
+    },
+    "almalinux": {
+      "method": "sysfs"
+    },
+    "debian": {
+      "method": "sysfs"
+    },
+    "opensuse": {
+      "method": "custom",
+      "custom_command": "ls -l /sys/block/{device}/device | awk -F'../' '{print $2}'"
+    },
+    "unknown": {
+      "method": "sysfs"
+    },
+    "intel": {
+      "lspci_cmd": "lspci -vvvs {bdf}"
+    },
+    "amd": {
+      "lspci_cmd": "lspci -k -s {bdf}"
+    },
+    "intel_rocky": {
+        "method": "sysfs"
+    },
+    "amd_rocky": {
+        "method": "custom",
+        "custom_command": "readlink -f /sys/block/{device}/device | grep -oE '[0-9a-f]{4}:[0-9a-f]{2}:[0-9a-f]{2}\\.[0-9]' || echo 'BDF_NOT_FOUND'"
+    },
+    "default": {
+      "lspci_cmd": "lspci -vvvs {bdf}"
+    }
+  }
+  

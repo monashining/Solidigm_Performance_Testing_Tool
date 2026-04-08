@@ -1,0 +1,23 @@
+{
+    "D5-P5336-U2": {
+      "61.44TB": {
+        "Consistency_4KB_Random_Read_%": 90,
+        "Consistency_4KB_Random_Write_%": 70,
+        "Consistency_16KB_Random_Read_%": 90,
+        "Consistency_16KB_Random_Write_%": 70
+      },
+
+      "122.88TB": {
+        "Consistency_4KB_Random_Read_%": 90,
+        "Consistency_4KB_Random_Write_%": 70,
+        "Consistency_16KB_Random_Read_%": 90,
+        "Consistency_16KB_Random_Write_%": 70,
+        "Consistency_32KB_Random_Read_%": 90,
+        "Consistency_32KB_Random_Write_%": 70
+      }
+
+    }
+      
+    }
+  
+  

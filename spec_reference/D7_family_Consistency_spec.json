@@ -1,0 +1,14 @@
+{
+  "D7-PS1010-U2-7.68TB": {
+    "spec_reference": {
+      "Consistency_128KB_Seq_Read_%": 90,
+      "Consistency_128KB_Seq_Write_%": 90,
+      "Consistency_4KB_Random_Read_%": 90,
+      "Consistency_4KB_Random_Write_%": 90,
+      "Consistency_4KB_Mixed_RW_70_30_%": 90,
+      "Consistency_8KB_Random_Read_%": 90,
+      "Consistency_8KB_Random_Write_%": 90,
+      "Consistency_8KB_Mixed_RW_70_30_%": 90
+    }
+  }
+}
